@@ -1,0 +1,7 @@
+.banner-section{
+    height: 500px;
+    background-image: url("/images/Banner-min.jpg");
+    background-repeat: no-repeat;
+    background-position:right center;
+    background-size: cover;
+}
