@@ -6,7 +6,7 @@ const Footer = () => {
             <div>
                 <img src="/images/AuctionGallery.png" alt="" />
             </div>
-            <div className='space-x-2 text-2xl'>
+            <div className='space-x-2 text-2xl font-sora'>
                 <a href="">Bid.</a>
                 <a href="">Win.</a>
                 <a href="">Own.</a>
@@ -18,7 +18,7 @@ const Footer = () => {
                         <a href="">How to Works</a>
             </div>
             <div>
-                <p>© 2025 AuctionHub. All rights reserved.</p>
+                <p className='font-sora'>© 2025 AuctionHub. All rights reserved.</p>
             </div>
         </div>
     );
