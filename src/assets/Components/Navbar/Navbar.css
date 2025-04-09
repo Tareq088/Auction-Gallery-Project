@@ -1,0 +1,12 @@
+.nav-logo{
+    width: 200px;
+    padding:10px 0px;
+}
+.badge{
+    background-color: black;
+    color: white;
+    width: 6px;
+    height: 20px;
+    font-size: 8px;
+    border-radius: 50%;
+}
