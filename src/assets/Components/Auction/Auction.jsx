@@ -1,4 +1,5 @@
 import React from 'react';
+import { CiHeart } from "react-icons/ci";
 
 const Auction = () => {
     return (
@@ -32,6 +33,7 @@ const Auction = () => {
 
                             </tbody>
                         </table>
+                        <CiHeart />
                     </div>
                 </div>
                 <div className="right-container w-[30%] bg-white rounded-2xl">

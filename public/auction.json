@@ -1,0 +1,66 @@
+[
+    {
+      "id": 1,
+      "title": "Vintage Leica M3 Camera",
+      "description": "A classic mid-century modern leather armchair in excellent condition.",
+      "currentBidPrice": 2850.00,
+      "timeLeft": "2 days left",
+      "bidsCount": 15,
+      "image": "https://ibb.co.com/ks0NSGrD"
+    },
+    {
+      "id": 2,
+      "title": "Antique Oak Writing Desk",
+      "description": "An early 20th-century oak writing desk with original brass handles.",
+      "currentBidPrice": 2850.00,
+      "timeLeft": "2 days left",
+      "bidsCount": 22,
+      "image": "https://ibb.co.com/9mVXtHdT"
+    },
+    {
+      "id": 3,
+      "title": "Original Apple Macintosh 128K (1984)",
+      "description": "A unique handcrafted ceramic vase with intricate floral patterns.",
+      "currentBidPrice": 2850.00,
+      "timeLeft": "2 days left",
+      "bidsCount": 8,
+      "image": "https://ibb.co.com/sfLs4SB"
+    },
+    {
+      "id": 4,
+      "title": "Rolex Submariner 16610",
+      "description": "A limited edition print by renowned contemporary artist.",
+      "currentBidPrice": 2850.00,
+      "timeLeft": "2 days left",
+      "bidsCount": 12,
+      "image": "https://ibb.co.com/6JFsYsbd"
+    },
+    {
+      "id": 5,
+      "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+      "description": "A 1920s gold pocket watch in working condition with original chain.",
+      "currentBidPrice": 2850.00,
+      "timeLeft": "2 days left",
+      "bidsCount": 30,
+      "image": "https://ibb.co.com/v6GscWLw"
+    },
+    {
+      "id": 6,
+      "title": "Mid-Century Modern Eames Lounge Chair",
+      "description": "A beautiful handwoven Persian rug with intricate designs and vibrant colors.",
+      "currentBidPrice": 2850.00,
+      "timeLeft": "2 days left",
+      "bidsCount": 18,
+      "image": "https://ibb.co.com/GQWXDFGs"
+    }
+    {
+        "id": 7,
+        "title": "Banksy Original Screen Print",
+        "description": "A beautiful handwoven Persian rug with intricate designs and vibrant colors.",
+        "currentBidPrice": 2850.00,
+        "timeLeft": "2 days left",
+        "bidsCount": 11,
+        "image": "https://ibb.co.com/PZJxPbk4"
+      }
+  ]
+  
