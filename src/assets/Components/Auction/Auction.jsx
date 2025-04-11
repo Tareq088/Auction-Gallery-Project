@@ -22,9 +22,9 @@ const Auction = ({auction,handleItems,handleAddPrice,handleToggle}) => {
 
     return (
         <>
-            <tr>
+            <tr className='border-t-2'>
                 <td className='flex items-center gap-2'>
-                    <img className='w-10 h-10' src={image} alt="" />
+                    <img className='w-10 h-10' src={image} alt=""/>
                     {title}
                     </td>
                 <td>$ {currentBidPrice}</td>
@@ -38,7 +38,13 @@ const Auction = ({auction,handleItems,handleAddPrice,handleToggle}) => {
                                     handleToggle();
                                     handleItems(auction)
                                     handleAddPrice(auction.currentBidPrice)}}> 
-                    <FaHeart size={20} style={{fill:clicked? "red" : "gray" , cursor: "pointer"} }/>
+                    <button disabled={clicked}> 
+                        <FaHeart  size={20} 
+                        style={{fill:clicked? "red" : "gray" ,
+                                cursor: clicked? "not-allowed" :"pointer",
+                        } }/>
+                    </button>
+
                     <ToastContainer/>
                     {/* <FontAwesomeIcon icon={faHeart} /> */}
                     </div>

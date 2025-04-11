@@ -14,12 +14,11 @@ const Auctions = ({handleItems, handleAddPrice,handleToggle}) => {
     // console.log(auctions.length)
     return (
         <div>
-            <div className="overflow-x-auto bg-white rounded-2xl">
-                <table className="table">
+            <div className="overflow-x-auto bg-white rounded-2xl p-5">
+                <table className="table border-2">
                     {/* head */}
                     <thead>
                     <tr>
-                        
                         <th>Items</th>
                         <th>Current Bid</th>
                         <th>Time Left</th>

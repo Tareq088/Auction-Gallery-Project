@@ -28,7 +28,7 @@ const handleSelectedItem =(item) =>{
                                 {
                                     items.map( item => 
                                         <div key ={item.id} className='flex gap-2 items-center border-2 rounded-lg border-black p-4 m-2'>
-                                            <img className='w-18 border-2 border-black rounded-md' src={item.image}></img>
+                                            <img className='w-18 h-17 border-2 border-black rounded-md' src={item.image}></img>
                                             <div className='flex flex-col'>
                                                 <p className='ellipsis'>{item.title}</p>
                                                 <p>$ {item.currentBidPrice}</p>
