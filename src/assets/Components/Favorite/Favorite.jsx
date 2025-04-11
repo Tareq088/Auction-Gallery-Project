@@ -1,15 +1,14 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { CiHeart } from "react-icons/ci";
-import './Favorite.css'
+import './Favorite.css';
+// import { ToastContainer, toast } from 'react-toastify';
 
-const Favorite = ({items,itemPrice,showNewDiv, handleSelectedItem}) => {
+const Favorite = ({items,itemPrice,showNewDiv, handleSelectedItem,handleDeleteId}) => {
 
+    // const notify = () =>{
+    //     toast("Item removed from Your Favorite Lists.");     
+    // }
 
-// const handleDeleteId =(id)=>{
-//    const newShowId = items.filter(item => item.id !==id)
-    
-// }
-// console.log(selectedId)
     return (
         <>
             <div className='flex justify-center gap-2 pt-3 pb-2'>
@@ -37,10 +36,16 @@ const Favorite = ({items,itemPrice,showNewDiv, handleSelectedItem}) => {
                                                 <p>$ {item.currentBidPrice}</p>
                                                 <p>Bids: {item.bidsCount}</p>
                                             </div>
-                                            <button onClick={()=>
+                                            <div onClick={()=>
                                                                 {handleSelectedItem(item);
-                                                                handleDeleteId(item.id)}} 
-                                                                className='btn'>x</button> 
+                                                                    
+                                                                handleDeleteId(item.id)}}> 
+                                                <button  className='btn'>
+                                                                    x
+                                                </button> 
+                                                {/* <ToastContainer/> */}
+                                            </div>
+
                                         </div>
                                     )
                                 }

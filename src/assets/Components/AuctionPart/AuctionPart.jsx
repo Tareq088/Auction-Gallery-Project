@@ -13,6 +13,14 @@ const AuctionPart = () => {
         // console.log(auction);
         setItems([...items, auction]);
     }
+
+        // x button e click korle oi id related div ta delete hbe
+     const handleDeleteId =(id)=>{
+            const newShowId = items.filter(item => item.id !==id);
+            setItems(newShowId);
+            }
+
+    console.log(items.length)
     // console.log(items.length)
     // console.log(items)
 
@@ -64,7 +72,7 @@ const AuctionPart = () => {
                         handleToggle={handleToggle}
                         showNewDiv = {showNewDiv}
                         handleSelectedItem={handleSelectedItem}
-                        // handleDeleteId={handleDeleteId}
+                        handleDeleteId={handleDeleteId}
                         >
                     </Favorite>
                 </div>
