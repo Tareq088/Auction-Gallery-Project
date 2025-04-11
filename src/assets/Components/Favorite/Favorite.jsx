@@ -1,12 +1,15 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { CiHeart } from "react-icons/ci";
 import './Favorite.css'
 
-const Favorite = ({items,itemPrice,showNewDiv}) => {
+const Favorite = ({items,itemPrice,showNewDiv, handleSelectedItem}) => {
 
-const handleSelectedItem =(item) =>{
-    console.log(item);
-}
+
+// const handleDeleteId =(id)=>{
+//    const newShowId = items.filter(item => item.id !==id)
+    
+// }
+// console.log(selectedId)
     return (
         <>
             <div className='flex justify-center gap-2 pt-3 pb-2'>
@@ -22,9 +25,9 @@ const handleSelectedItem =(item) =>{
                               <p className='text-center'>Click the heart icon on any item <br /> to add it to your favorites</p>
                           </div>
                         )
-                        :
-                        (
-                            <div className='flex flex-col items-center justify-center'>
+                        : 
+                            (
+                                <div className='flex flex-col items-center justify-center'>
                                 {
                                     items.map( item => 
                                         <div key ={item.id} className='flex gap-2 items-center border-2 rounded-lg border-black p-4 m-2'>
@@ -34,12 +37,16 @@ const handleSelectedItem =(item) =>{
                                                 <p>$ {item.currentBidPrice}</p>
                                                 <p>Bids: {item.bidsCount}</p>
                                             </div>
-                                            <button onClick={()=>handleSelectedItem(item)} className='btn'>x</button> 
+                                            <button onClick={()=>
+                                                                {handleSelectedItem(item);
+                                                                handleDeleteId(item.id)}} 
+                                                                className='btn'>x</button> 
                                         </div>
                                     )
                                 }
-                            </div>
-                        )
+                                </div>
+                            )
+                        
                 }
 
             <hr className='text-gray-200 my-3'/>

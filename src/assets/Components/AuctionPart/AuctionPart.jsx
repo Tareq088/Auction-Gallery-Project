@@ -35,6 +35,11 @@ const AuctionPart = () => {
         const parseFloatTotalItemPrice = parseFloat(TotalItemPrice).toFixed(2);
         setItemPrice (parseFloatTotalItemPrice);  
     }
+    // x e click korle price kombe
+    const handleSelectedItem = (item) =>{
+        const deletePrice = parseFloat(item.currentBidPrice.split(",").join(""))
+        setItemPrice(itemPrice-deletePrice);
+    }
 
        
 
@@ -57,7 +62,10 @@ const AuctionPart = () => {
                         items={items}
                         itemPrice={itemPrice}
                         handleToggle={handleToggle}
-                        showNewDiv = {showNewDiv}>
+                        showNewDiv = {showNewDiv}
+                        handleSelectedItem={handleSelectedItem}
+                        // handleDeleteId={handleDeleteId}
+                        >
                     </Favorite>
                 </div>
             </div>

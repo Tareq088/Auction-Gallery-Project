@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
-// import { CiHeart } from "react-icons/ci";
+
 import { FaHeart } from "react-icons/fa";
+import { CiHeart } from "react-icons/ci";
+import { GoHeartFill } from "react-icons/go";
 import { ToastContainer, toast } from 'react-toastify';
 // import 'react-toastify/dist/ReactToastify.css'
 // import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
@@ -36,15 +38,17 @@ const Auction = ({auction,handleItems,handleAddPrice,handleToggle}) => {
                     onClick={() =>{setClicked(!clicked); 
                                     toastClick();
                                     handleToggle();
-                                    handleItems(auction)
+                                    handleItems(auction);
                                     handleAddPrice(auction.currentBidPrice)}}> 
-                    <button disabled={clicked}> 
-                        <FaHeart  size={20} 
+                    <button 
+                        size={20} 
+                        disabled={clicked}              
                         style={{fill:clicked? "red" : "gray" ,
                                 cursor: clicked? "not-allowed" :"pointer",
-                        } }/>
+                                } }> 
+                        {clicked? <GoHeartFill size={20} style={{color:"red"}}/> : <CiHeart size={20}/> 
+                        }
                     </button>
-
                     <ToastContainer/>
                     {/* <FontAwesomeIcon icon={faHeart} /> */}
                     </div>
