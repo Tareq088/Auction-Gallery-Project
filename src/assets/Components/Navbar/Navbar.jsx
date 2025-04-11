@@ -7,7 +7,7 @@ const Navbar = () => {
             <div className="bg-base-100 shadow-sm">
                 <div className='flex justify-between items-center px-5'>
                     <div className='nav-logo'>
-                        <img src="/images/AuctionGallery.png" alt="Auction Gallery Logo" />
+                        <h1 className='font-bold text-2xl cursor-pointer'>Auction<span className='text-yellow-400'> Gallery</span></h1>
                     </div>
                     <div className='space-x-5 text-xl '>
                         <a href="">Home</a>

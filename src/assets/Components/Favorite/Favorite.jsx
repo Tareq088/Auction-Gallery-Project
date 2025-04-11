@@ -3,9 +3,10 @@ import { CiHeart } from "react-icons/ci";
 import './Favorite.css'
 
 const Favorite = ({items,itemPrice,showNewDiv}) => {
-    // console.log(itemPrice)
-    // console.log(showNewDiv);
 
+const handleSelectedItem =(item) =>{
+    console.log(item);
+}
     return (
         <>
             <div className='flex justify-center gap-2 pt-3 pb-2'>
@@ -13,8 +14,6 @@ const Favorite = ({items,itemPrice,showNewDiv}) => {
                 <p className='font-sora text-xl'>Favorite Items</p>
             </div>
             <hr className='text-gray-200'/>
-            
-
                 {
                     !showNewDiv ?
                         (
@@ -35,7 +34,7 @@ const Favorite = ({items,itemPrice,showNewDiv}) => {
                                                 <p>$ {item.currentBidPrice}</p>
                                                 <p>Bids: {item.bidsCount}</p>
                                             </div>
-                                            <button className='btn'>x</button> 
+                                            <button onClick={()=>handleSelectedItem(item)} className='btn'>x</button> 
                                         </div>
                                     )
                                 }

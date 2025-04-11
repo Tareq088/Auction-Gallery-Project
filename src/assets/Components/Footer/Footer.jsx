@@ -4,8 +4,9 @@ const Footer = () => {
     return (
             <div className='flex flex-col items-center py-20 gap-2'>
                 <div>
-                    <img src="/images/AuctionGallery.png" alt="" />
+                <h1 className='font-bold text-4xl'>Auction<span className='text-yellow-400'> Gallery</span></h1>
                 </div>
+            
                 <div className='space-x-2 text-2xl'>
                     <a href="">Bid.</a>
                     <a href="">Win.</a>

@@ -13,30 +13,30 @@ const AuctionPart = () => {
         // console.log(auction);
         setItems([...items, auction]);
     }
-    console.log(items.length)
-    console.log(items)
+    // console.log(items.length)
+    // console.log(items)
 
 
-    // heart button e click korle div change hobar jonno
+                // heart button e click korle div change hobar jonno
     const [showNewDiv, setShowNewDiv] = useState(false)
     const handleToggle =()=>{
         setShowNewDiv(true)
     }
     // console.log(showNewDiv)
-        // price gula jog korbo
+                    // price gula jog korbo
     const [itemPrice, setItemPrice] = useState(0);
     // const [priceArray, setPriceArray] = useState([])
     const handleAddPrice = (price) =>{
         const pricesData = price.split(",");
-        console.log(pricesData);
+        // console.log(pricesData);
         const priceWithoutComma = pricesData.join("");
-        console.log(priceWithoutComma);
+        // console.log(priceWithoutComma);
         const TotalItemPrice = parseFloat(itemPrice) + parseFloat(priceWithoutComma);
         const parseFloatTotalItemPrice = parseFloat(TotalItemPrice).toFixed(2);
         setItemPrice (parseFloatTotalItemPrice);  
     }
 
-        // console.log(itemPrice);
+       
 
     return (
         <div className='font-sora py-20 px-5 space-y-4 bg-slate-100'>
@@ -50,7 +50,6 @@ const AuctionPart = () => {
                     handleToggle={handleToggle}
                     >
                     </Auctions>
-
                 </div>
 
                 <div className="right-container w-[30%] bg-white rounded-2xl ">
