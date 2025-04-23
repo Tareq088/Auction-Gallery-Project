@@ -10,18 +10,19 @@ import { ToastContainer, toast } from 'react-toastify';
 
 import './Auction.css'
 
-const Auction = ({auction,handleItems,handleAddPrice,handleToggle}) => {
+const Auction = ({auction,handleItems,handleAddPrice, clickedId}) => {
     // console.log(auction);
     const {image,title,currentBidPrice,timeLeft} = auction;
     const [clicked, setClicked] = useState(false);
-    // const toggleClick = ( ) =>{
-    //     setClicked(!clicked);   
-    // }
+    const handleSetClicked = () =>{
+        setClicked(!clicked);
+    }
     const toastClick = () =>{
         toast("Item added to Your Favorite Lists.");     
     }
+    
     // console.log(clicked)
-
+    //  console.log("clicked id is:", {clickedId})
     return (
         <>
             <tr className='border-t-2'>
@@ -32,12 +33,9 @@ const Auction = ({auction,handleItems,handleAddPrice,handleToggle}) => {
                 <td>$ {currentBidPrice}</td>
                 <td>{timeLeft}</td>
                 <td className='flex justify-center'>
-                
-
                     <div className=''  
-                    onClick={() =>{setClicked(!clicked); 
-                                    toastClick();
-                                    handleToggle();
+                    onClick={() =>{ handleSetClicked(); 
+                                    toastClick();   
                                     handleItems(auction);
                                     handleAddPrice(auction.currentBidPrice)}}> 
                     <button 

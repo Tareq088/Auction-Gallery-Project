@@ -4,50 +4,50 @@ import { CiHeart } from "react-icons/ci";
 import Auctions from '../Auctions/Auctions';
 import Favorite from '../Favorite/Favorite';
 import { GiCannonShot } from 'react-icons/gi';
+import { toast } from 'react-toastify';
 
 const AuctionPart = () => {
 
     const [items, setItems] = useState([]);
     
     const handleItems =(auction) =>{
-        // console.log(auction);
         setItems([...items, auction]);
     }
+      
 
         // x button e click korle oi id related div ta delete hbe
-     const handleDeleteId =(id)=>{
+    const handleDeleteId =(id)=>{
             const newShowId = items.filter(item => item.id !==id);
             setItems(newShowId);
+            toast("Item deleted from Your Favorite Lists.");  
             }
-
-    console.log(items.length)
-    // console.log(items.length)
-    // console.log(items)
-
-
                 // heart button e click korle div change hobar jonno
-    const [showNewDiv, setShowNewDiv] = useState(false)
-    const handleToggle =()=>{
-        setShowNewDiv(true)
-    }
-    // console.log(showNewDiv)
+
                     // price gula jog korbo
     const [itemPrice, setItemPrice] = useState(0);
-    // const [priceArray, setPriceArray] = useState([])
+
     const handleAddPrice = (price) =>{
         const pricesData = price.split(",");
-        // console.log(pricesData);
         const priceWithoutComma = pricesData.join("");
-        // console.log(priceWithoutComma);
         const TotalItemPrice = parseFloat(itemPrice) + parseFloat(priceWithoutComma);
         const parseFloatTotalItemPrice = parseFloat(TotalItemPrice).toFixed(2);
         setItemPrice (parseFloatTotalItemPrice);  
     }
-    // x e click korle price kombe
+                // x e click korle price kombe
     const handleSelectedItem = (item) =>{
         const deletePrice = parseFloat(item.currentBidPrice.split(",").join(""))
         setItemPrice(itemPrice-deletePrice);
     }
+
+            // x button e click korle red heart Icon ta abar white hoye jabe
+    const [clickedId, setClickedId] = useState("")
+    const handleHeartButton =(id) =>{
+        console.log("delete id:",id)
+        setClickedId(id);
+        
+    }
+    console.log("x clicked id:", clickedId);
+ 
 
        
 
@@ -60,7 +60,7 @@ const AuctionPart = () => {
                     <Auctions 
                     handleItems={handleItems}
                     handleAddPrice={handleAddPrice}
-                    handleToggle={handleToggle}
+                    clickedId ={clickedId}
                     >
                     </Auctions>
                 </div>
@@ -69,10 +69,9 @@ const AuctionPart = () => {
                     <Favorite 
                         items={items}
                         itemPrice={itemPrice}
-                        handleToggle={handleToggle}
-                        showNewDiv = {showNewDiv}
                         handleSelectedItem={handleSelectedItem}
                         handleDeleteId={handleDeleteId}
+                        handleHeartButton={handleHeartButton}
                         >
                     </Favorite>
                 </div>

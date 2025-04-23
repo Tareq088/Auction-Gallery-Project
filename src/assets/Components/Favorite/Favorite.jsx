@@ -3,7 +3,7 @@ import { CiHeart } from "react-icons/ci";
 import './Favorite.css';
 // import { ToastContainer, toast } from 'react-toastify';
 
-const Favorite = ({items,itemPrice,showNewDiv, handleSelectedItem,handleDeleteId}) => {
+const Favorite = ({items,itemPrice, handleSelectedItem,handleDeleteId, handleHeartButton}) => {
 
     // const notify = () =>{
     //     toast("Item removed from Your Favorite Lists.");     
@@ -17,7 +17,7 @@ const Favorite = ({items,itemPrice,showNewDiv, handleSelectedItem,handleDeleteId
             </div>
             <hr className='text-gray-200'/>
                 {
-                    !showNewDiv ?
+                    items.length==0 ?
                         (
                           <div className='flex flex-col items-center justify-center'>
                               <h2 className='font-bold text-2xl py-3'>No favorites yet</h2>
@@ -38,7 +38,7 @@ const Favorite = ({items,itemPrice,showNewDiv, handleSelectedItem,handleDeleteId
                                             </div>
                                             <div onClick={()=>
                                                                 {handleSelectedItem(item);
-                                                                    
+                                                                handleHeartButton(item.id);
                                                                 handleDeleteId(item.id)}}> 
                                                 <button  className='btn'>
                                                                     x

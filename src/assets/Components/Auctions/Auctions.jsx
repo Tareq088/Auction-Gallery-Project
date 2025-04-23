@@ -3,19 +3,19 @@ import { CiHeart } from "react-icons/ci";
 import './Auctions.css'
 import Auction from '../Auction/Auction';
 
-const Auctions = ({handleItems, handleAddPrice,handleToggle}) => {
+const Auctions = ({handleItems, handleAddPrice, clickedId}) => {
     const [auctions, setAuctions] = useState([]);
     useEffect( ()=>{ 
         fetch("auction.json")
             .then (res => res.json())
             .then (data=>setAuctions(data))
-    }, [auctions])
+    }, [])
     // console.log(auctions)
     // console.log(auctions.length)
     return (
         <div>
             <div className="overflow-x-auto bg-white rounded-2xl p-5">
-                <table className="table border-2">
+                <table className="table border-2 rounded-2xl">
                     {/* head */}
                     <thead>
                     <tr>
@@ -33,7 +33,7 @@ const Auctions = ({handleItems, handleAddPrice,handleToggle}) => {
                             key={auction.id} 
                             handleItems={handleItems}
                             handleAddPrice={handleAddPrice}
-                            handleToggle={handleToggle}
+                            clickedId = {clickedId}
                             auction={auction}>
                         </Auction>
                     // {auctions.map(auction => 
